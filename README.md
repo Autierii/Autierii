@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Rafael Autieri
 
-**Developer of [Clico](https://app.clico.ai) · Software Engineering student at FIAP (final semester) · São Paulo, Brazil**
+**Full-Stack Web Developer · Sole developer of [Clico](https://www.clico.ai) · B.Sc. in Software Engineering (FIAP, 2026) · São Paulo, Brazil**
 
-<a href="https://www.linkedin.com/in/rafael-autieri-a88234116/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/rafael-autieri-dos-anjos-a88234116/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:rafaelautieri9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/Autierii"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
@@ -16,8 +16,9 @@
 
 Since I was a kid I've been passionate about computers and how they work — today I'm turning that into a career as a **Software Developer**.
 
-- 🚀 I'm the developer of **[Clico](https://app.clico.ai)**
-- 🎓 In the **last semester** of my **B.Sc. in Software Engineering** at **FIAP** (São Paulo) — graduating in **2026**
+- 💼 **Development & Automation Intern** at **Chili** (digital marketing agency) since Jan 2026 — being promoted to **Junior Web Developer** in Jan 2027
+- 🚀 **Sole developer of [Clico](https://www.clico.ai)**: a SaaS for SEO, traffic and paid-media audits with AI, shipped as a web dashboard, a Chrome extension and an Android app (1,000+ Play Store downloads)
+- 🎓 **B.Sc. in Software Engineering** at **FIAP** (São Paulo), graduated in **2026**
 - 🔭 Day to day I work with **full-stack web apps** (React + TypeScript + Node), **REST APIs** and **computer vision** models that run on mobile
 - 🤖 Also into hardware: Arduino firmware for a 2WD robot in the FIAP Maker Lab
 - 🎮 Outside of code I make gaming content and I'm developing a mobile survivor-roguelike game
@@ -29,6 +30,8 @@ Since I was a kid I've been passionate about computers and how they work — tod
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| 📈 **[Clico](https://www.clico.ai)** | SaaS that audits any website's traffic, SEO, paid media and AI-search visibility, with Google Analytics 4, Search Console, Google Ads and Meta integrations and an AI blog generator that publishes to WordPress and Shopify. Built end to end by me at Chili. | React · TypeScript · Node.js · Chrome Extension · Android |
+| 🛡️ **[Golpe Zero](https://github.com/Autierii/golpe-zero)** | Helps older adults spot scams: send a screenshot or message and get a plain-language verdict, in text and voice. I owned production: containers, Azure infra as code and a DevSecOps pipeline with monitoring. **[▶ Live MVP](https://golpezero.northcentralus.cloudapp.azure.com)** | FastAPI · Docker · Terraform · Azure · GitHub Actions · Grafana |
 | 🏫 **[School Grid Creator](https://github.com/Autierii/School-Grid-Creator)** | Generates conflict-free school timetables in milliseconds using a conflict-driven tabu search, with AI-assisted data entry and Excel export. | React 19 · TypeScript · Express · Prisma |
 | 🚶 **[Sidewalk Audit with YOLOv8](https://github.com/Autierii/auditoria-calcadas-yolo)** | Computer vision pipeline that detects sidewalk issues in São Paulo, with an ONNX model running live on the phone camera. **[▶ Try it](https://autierii.github.io/auditoria-calcadas-yolo/)** | Python · YOLOv8n · ONNX · JavaScript |
 
@@ -56,6 +59,7 @@ Since I was a kid I've been passionate about computers and how they work — tod
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **AI & computer vision**  
 ![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
@@ -70,6 +74,11 @@ Since I was a kid I've been passionate about computers and how they work — tod
 
 **DevOps, testing & tools**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white)
@@ -83,7 +92,7 @@ Since I was a kid I've been passionate about computers and how they work — tod
 
 ## 🏛️ Education
 
-- **B.Sc. in Software Engineering** — FIAP, São Paulo · *final semester, graduating in 2026*
+- **B.Sc. in Software Engineering** — FIAP, São Paulo · *graduated in 2026*
 - **Extra courses (FIAP & Alura):** Big Data, Data Modeling, Blockchain, MySQL DML, Oracle DB, Python, Project Management, Social Responsibility & Sustainability
 
 ---
