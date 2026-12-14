@@ -4,7 +4,6 @@
 
 **Full-Stack Web Developer · Sole developer of [Clico](https://www.clico.ai) · B.Sc. in Software Engineering (FIAP, 2026) · São Paulo, Brazil**
 
-<a href="https://www.linkedin.com/in/rafael-autieri-dos-anjos-a88234116/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:rafaelautieri9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/Autierii"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
@@ -113,15 +112,6 @@ Since I was a kid I've been passionate about computers and how they work — tod
 ## 🎮 Beyond code
 
 <div align="center">
-
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCxcH86shFHaBKM2-CVxp98g)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@rafaelautieri)
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/autieri_)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rafa_autieri/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/rafa_autieri)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/rafael.autieri.3/)
-
-<br/>
 
 <img alt="City" width="100%" src="https://github.com/user-attachments/assets/206fd0f7-436a-4958-b851-77dd530b5351" />
 
