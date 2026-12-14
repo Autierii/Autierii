@@ -4,9 +4,6 @@
 
 **Full-Stack Web Developer · Sole developer of [Clico](https://www.clico.ai) · B.Sc. in Software Engineering (FIAP, 2026) · São Paulo, Brazil**
 
-<a href="mailto:rafaelautieri9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Autierii"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
 </div>
 
 ---
@@ -109,10 +106,6 @@ Since I was a kid I've been passionate about computers and how they work — tod
 
 ---
 
-## 🎮 Beyond code
+## 📫 Contact me
 
-<div align="center">
-
-<img alt="City" width="100%" src="https://github.com/user-attachments/assets/206fd0f7-436a-4958-b851-77dd530b5351" />
-
-</div>
+[rafaelautieri9@gmail.com](mailto:rafaelautieri9@gmail.com)
