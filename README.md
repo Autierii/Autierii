@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Rafael Autieri
+# Hi, I'm Rafael Autieri 👋
 
 **Full-Stack Web Developer · Sole developer of [Clico](https://www.clico.ai) · B.Sc. in Software Engineering (FIAP, 2026) · São Paulo, Brazil**
 
@@ -8,32 +8,32 @@
 
 ---
 
-## 🧠 About me
+## About me
 
-Since I was a kid I've been passionate about computers and how they work — today I'm turning that into a career as a **Software Developer**.
+I've been curious about how computers work since I was a kid. These days I get to build software for a living, and I still enjoy it.
 
-- 💼 **Development & Automation Intern** at **Chili** (digital marketing agency) since Jan 2026 — being promoted to **Junior Web Developer** in Jan 2027
-- 🚀 **Sole developer of [Clico](https://www.clico.ai)**: a SaaS for SEO, traffic and paid-media audits with AI, shipped as a web dashboard, a Chrome extension and an Android app (1,000+ Play Store downloads)
-- 🎓 **B.Sc. in Software Engineering** at **FIAP** (São Paulo), graduated in **2026**
-- 🔭 Day to day I work with **full-stack web apps** (React + TypeScript + Node), **REST APIs** and **computer vision** models that run on mobile
-- 🤖 Also into hardware: Arduino firmware for a 2WD robot in the FIAP Maker Lab
-- 🎮 Outside of code I make gaming content and I'm developing a mobile survivor-roguelike game
-- 🌎 Languages: Portuguese (native) · English (fluent) · Spanish (intermediate)
+- **Development & Automation Intern** at **Chili**, a digital marketing agency, since Jan 2026, moving up to **Junior Web Developer** in Jan 2027.
+- **Sole developer of [Clico](https://www.clico.ai)**, an AI-powered SaaS for SEO, traffic and paid-media audits. It ships as a web dashboard, a Chrome extension and an Android app (1,000+ Play Store downloads).
+- **B.Sc. in Software Engineering** from **FIAP** (São Paulo), class of 2026.
+- Day to day I work on **full-stack web apps** (React, TypeScript, Node.js), **REST APIs** and **computer vision** models that run on mobile.
+- I like hardware too: I wrote the Arduino firmware for a 2WD robot at the FIAP Maker Lab.
+- Off the clock, I make gaming videos and I'm building a mobile survivor-roguelike game.
+- **Languages:** Portuguese (native), English (professional working), Spanish (intermediate).
 
 ---
 
-## 📁 Projects
+## Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| 📈 **[Clico](https://www.clico.ai)** | SaaS that audits any website's traffic, SEO, paid media and AI-search visibility, with Google Analytics 4, Search Console, Google Ads and Meta integrations and an AI blog generator that publishes to WordPress and Shopify. Built end to end by me at Chili. | React · TypeScript · Node.js · Chrome Extension · Android |
-| 🛡️ **[Golpe Zero](https://github.com/Autierii/golpe-zero)** | Helps older adults spot scams: send a screenshot or message and get a plain-language verdict, in text and voice. I owned production: containers, Azure infra as code and a DevSecOps pipeline with monitoring. **[▶ Live MVP](https://golpezero.northcentralus.cloudapp.azure.com)** | FastAPI · Docker · Terraform · Azure · GitHub Actions · Grafana |
-| 🏫 **[School Grid Creator](https://github.com/Autierii/School-Grid-Creator)** | Generates conflict-free school timetables in milliseconds using a conflict-driven tabu search, with AI-assisted data entry and Excel export. | React 19 · TypeScript · Express · Prisma |
-| 🚶 **[Sidewalk Audit with YOLOv8](https://github.com/Autierii/auditoria-calcadas-yolo)** | Computer vision pipeline that detects sidewalk issues in São Paulo, with an ONNX model running live on the phone camera. **[▶ Try it](https://autierii.github.io/auditoria-calcadas-yolo/)** | Python · YOLOv8n · ONNX · JavaScript |
+| **[Clico](https://www.clico.ai)** | SaaS that audits any website's traffic, SEO, paid media and AI-search visibility, with Google Analytics 4, Search Console, Google Ads and Meta integrations, plus an AI blog generator that publishes to WordPress and Shopify. I'm its sole developer; the web app, extension and Android app are products of the company Clico. | React · TypeScript · Node.js · Chrome Extension · Android |
+| **[Golpe Zero](https://github.com/Autierii/golpe-zero)** | Helps older adults spot scams: send a screenshot or a message and get a plain-language verdict, in text and voice. Built as a team at FIAP; I owned production: containers, Azure infrastructure as code and a DevSecOps pipeline with monitoring. | FastAPI · Docker · Terraform · Azure · GitHub Actions · Grafana |
+| **[School Grid Creator](https://github.com/Autierii/School-Grid-Creator)** | Generates conflict-free school timetables in milliseconds using a conflict-driven tabu search, with AI-assisted data entry and Excel export. | React 19 · TypeScript · Express · Prisma |
+| **[Sidewalk Audit with YOLOv8](https://github.com/Autierii/auditoria-calcadas-yolo)** | Computer vision pipeline that detects sidewalk issues in São Paulo, with an ONNX model running live on the phone camera. **[Try it](https://autierii.github.io/auditoria-calcadas-yolo/)** | Python · YOLOv8n · ONNX · JavaScript |
 
 ---
 
-## 🧑‍💻 Tech stack
+## Tech stack
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -86,14 +86,14 @@ Since I was a kid I've been passionate about computers and how they work — tod
 
 ---
 
-## 🏛️ Education
+## Education
 
-- **B.Sc. in Software Engineering** — FIAP, São Paulo · *graduated in 2026*
+- **B.Sc. in Software Engineering**, FIAP, São Paulo (graduated in 2026)
 - **Extra courses (FIAP & Alura):** Big Data, Data Modeling, Blockchain, MySQL DML, Oracle DB, Python, Project Management, Social Responsibility & Sustainability
 
 ---
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -106,6 +106,6 @@ Since I was a kid I've been passionate about computers and how they work — tod
 
 ---
 
-## 📫 Contact me
+## Contact me
 
-[rafaelautieri9@gmail.com](mailto:rafaelautieri9@gmail.com)
+Want to talk about a project or just tech in general? Drop me a line at [rafaelautieri9@gmail.com](mailto:rafaelautieri9@gmail.com).
